@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minha Princesa</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>❤️ NEY DAY ❤️</h1>
+
+      <img src="neyday.png" alt="Foto" class="foto" />
+
+      <p>✨</p>
+    </div>
+
+    <script>
+      for (let i = 0; i < 30; i++) {
+        const c = document.createElement("div");
+        c.innerHTML = "❤️Ney day";
+        c.classList.add("coracao");
+        c.style.left = Math.random() * 100 + "vw";
+        c.style.fontSize = 20 + Math.random() * 30 + "px";
+        c.style.animationDuration = 4 + Math.random() * 4 + "s";
+        document.body.appendChild(c);
+      }
+    </script>
+  </body>
+</html>
